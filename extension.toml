@@ -1,0 +1,15 @@
+[extension]
+id = "argent"
+name = "Argent"
+description = "Argent language support for Zed"
+version = "0.1.0"
+schema_version = 1
+authors = ["PJ Tatlow <pjtatlow@gmail.com>"]
+repository = "https://github.com/argent-dev/zed-argent"
+
+[language_servers.argent]
+name = "Argent"
+language = "Argent"
+
+[grammars.argent]
+repository = "https://github.com/argent-dev/tree-sitter-argent"
